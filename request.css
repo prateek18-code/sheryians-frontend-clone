@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+.container{
+    min-height: 100vh;
+    width: 100%;
+    background-color: black;
+    background-image: url(https://dfdx9u0psdezh.cloudfront.net/common/Background_mobile.svg);
+    background-attachment: fixed;
+    padding-top: 90px;
+
+}
+.navbar{
+    height: 90px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    background: rgba(28, 28, 28, 0.1);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+
+}
+@font-face {
+    font-family: shery1;
+    src: url(./font1.woff2);
+}
+@font-face {
+    font-family: shery2;
+    src: url(./font2.woff2);
+}
+@font-face {
+    font-family: shery3;
+    src: url(./font3.woff2);
+}
+a{
+    font-family: shery1;
+    color: white;
+    text-decoration: none;
+}
+.sheryimg1{
+    height: 30%;
+    width: 15%;
+}
+.linknav{
+    display: flex;
+    height: 45%;
+    width: 38%;
+    justify-content: space-around;
+    align-items: center;
+    border: 0.1rem solid  rgb(71, 70, 70);
+    border-radius: 10px;
+
+}
+.signin{
+    color: white;
+    background-color: rgb(0, 0, 0);
+    height: 29%;
+    width: 5%;
+    display: flex;
+    align-items: center;
+    border: 10px solid transparent;
+    border-radius: 10px;
+    
+}
+.signin:hover{
+    background-color: #e8602e;
+}
+
+#home:hover{
+    color: #e8602e;
+}
+#courses:hover{
+    color: #e8602e;
+}
+#bootcamp:hover{
+    color: #e8602e;
+}
+#form:hover{
+    color: #e8602e;
+}
+.container2{
+    height: calc(100vh - 90px);
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: #000;
+   
+}
+.formbox{
+    width: 30%;
+    background-color: black;
+    margin: auto;
+    text-align: center;
+    font-family: shery1;
+    padding-top: 28px;
+    border: rgb(114, 111, 111) 0.1px solid;
+    border-bottom: none;
+}
+.formbox p{
+    font-size: 12px;
+    color: rgb(107, 107, 107);
+    font-weight: 500;
+}
+.formbox h2{
+    line-height: 35px;
+    color: white;
+}
+.container2 .forms{
+    flex: 1;
+    width: 30%;
+    margin: auto;
+    background-color: transparent;
+    padding-left: 25px;
+    padding-top: 8px;
+    line-height: 25px;
+    font-family: shery1;
+    color: rgb(107, 107, 107);
+    border: rgb(114, 111, 111) 0.1px solid;
+    border-top: none;
+}
+input{
+    height: 35px;
+    width: 92%;
+    font-weight: 200;
+    font-size: 11px;
+    padding-left: 9px;
+    border-radius: 5px;
+    background-color: transparent;
+    color: white;
+    border: rgb(114, 111, 111) 0.1px solid;
+}
+select{
+    height: 35px;
+    width: 92%;
+    font-weight: 200;
+    font-size: 10px;
+    border-radius: 8px;
+    padding-left: 9px;
+    background-color: transparent;
+    border: rgb(114, 111, 111) 0.1px solid;
+    border-radius: 5px;
+    color: rgb(224, 215, 215);
+}
+#date{
+    color: white;
+}
+h6{
+    font-weight: 400;
+}
+#notes{
+    height: 60px;
+    width: 92%;
+}
+.forms button{
+    height: 40px;
+    width: 92%;
+    margin-top: 15px;
+    color: white;
+    background-color: #e8602e;
+    border: #e8602e 1px solid;
+    border-radius: 5px;
+}
